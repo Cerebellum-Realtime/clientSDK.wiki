@@ -1,5 +1,3 @@
-## Cerebellum Options
-
 When creating a new instance of Cerebellum, you can pass in an options object to customize the behavior of the Cerebellum instance. Below is a detailed explanation of the available options and their descriptions.
 
 ```TypeScript
