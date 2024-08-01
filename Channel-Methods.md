@@ -1,5 +1,3 @@
-### Channel Methods
-
 Channel methods in the Cerebellum SDK enable you to work with specific communication channels. These methods allow you to subscribe to channels, unsubscribe when needed, and retrieve past messages. Channels provide a way to organize your real-time communication, making it easy to separate concerns and manage different streams of data within your application.
 
 #### `subscribeChannel`
