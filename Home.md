@@ -1,7 +1,5 @@
 # Cerebellum SDK Documentation
 
-## Introduction
-
 The Cerebellum SDK is a powerful library that simplifies real-time communication in web applications. Built as an abstraction over socket.io, it provides enhanced capabilities for message handling, presence management, and channel-based communication. Key features include:
 
 - Easy WebSocket connection management
